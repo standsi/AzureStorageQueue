@@ -49,9 +49,10 @@ This is convenient in the visual editor, but it is tied to Home Assistant `devic
 If a device/config entry is deleted and recreated, `device_id` changes and existing device-trigger
 automations must be reselected.
 
-### YAML trigger (more stable across device recreation)
+### Integration trigger (more stable across device recreation)
 
-Use the custom trigger platform directly in YAML:
+Select the integration's "Message received" trigger in the automation editor, or use
+the custom trigger platform directly in YAML:
 
 ```yaml
 triggers:
@@ -65,7 +66,7 @@ Supported trigger fields:
 - `device_id`
 - `receive_queue_name`
 
-You can use one or combine them for stricter matching.
+Specify at least one field. You can combine them for stricter matching.
 
 ## Event Metadata
 

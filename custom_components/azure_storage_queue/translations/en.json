@@ -50,6 +50,23 @@
       "azure_storage_queue.message_received": "Message received"
     }
   },
+  "triggers": {
+    "message_received": {
+      "name": "Message received",
+      "description": "Triggers when a message is received. Specify at least one field.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Queue configuration"
+        },
+        "device_id": {
+          "name": "Device"
+        },
+        "receive_queue_name": {
+          "name": "Receive queue name"
+        }
+      }
+    }
+  },
   "exceptions": {
     "device_not_valid": {
       "message": "Device with ID {device_id} is invalid or not found."

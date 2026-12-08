@@ -1,0 +1,17 @@
+message_received:
+  fields:
+    config_entry_id:
+      required: false
+      selector:
+        config_entry:
+          integration: azure_storage_queue
+    device_id:
+      required: false
+      selector:
+        device:
+          filter:
+            - integration: azure_storage_queue
+    receive_queue_name:
+      required: false
+      selector:
+        text:
