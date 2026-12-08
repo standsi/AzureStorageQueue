@@ -17,16 +17,16 @@ jobs:
       - name: Set the version
         run: |
           version="${GITHUB_REF_NAME#v}"
-          jq --arg v "$version" '.version = $v' custom_components/azurestoragequeue/manifest.json > manifest.tmp
-          mv manifest.tmp custom_components/azurestoragequeue/manifest.json
+          jq --arg v "$version" '.version = $v' custom_components/azure_storage_queue/manifest.json > manifest.tmp
+          mv manifest.tmp custom_components/azure_storage_queue/manifest.json
 
       # the integration folder as the zip HACS installs
       - name: Zip the integration
-        run: cd custom_components/azurestoragequeue && zip -r ../../azurestoragequeue.zip .
+        run: cd custom_components/azure_storage_queue && zip -r ../../azure_storage_queue.zip .
 
       # the zip as an asset of this release
       - name: Upload the zip
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload "$GITHUB_REF_NAME" azurestoragequeue.zip
+        run: gh release upload "$GITHUB_REF_NAME" azure_storage_queue.zip
 

@@ -3,5 +3,5 @@
   "render_readme": true,
   "homeassistant": "2026.9.0",
   "zip_release": true,
-  "filename": "azurestoragequeue.zip"
+  "filename": "azure_storage_queue.zip"
 }
