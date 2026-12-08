@@ -1,5 +1,5 @@
 {
-  "name": "AzureStorageQueue",
+  "name": "Azure Storage Queue",
   "render_readme": true,
   "homeassistant": "2026.9.0",
   "zip_release": true,
