@@ -1,5 +1,5 @@
 {
-  "domain": "azure_storage_queue",
+  "domain": "azurestoragequeue",
   "name": "Azure Storage Queue",
   "codeowners": ["@standsi"],
   "config_flow": true,
