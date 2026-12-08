@@ -1,0 +1,64 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Device is already configured"
+    },
+    "error": {
+      "cannot_connect": "Failed to connect",
+      "invalid_auth": "Invalid authentication",
+      "unknown": "Unexpected error",
+      "no_queue_configured": "At least one of receive queue name or send queue name must be set",
+      "same_queue_name": "Receive queue name and send queue name must be different",
+      "duplicate_receive_queue": "A configuration for this account already uses that receive queue name"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "acctname": "Account Name",
+          "connstring": "Connection String",
+          "queuename": "Receive queue name",
+          "send_queuename": "Send queue name"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "queue_message": {
+        "name": "Last message"
+      }
+    }
+  },
+  "services": {
+    "send_message": {
+      "name": "Send message",
+      "description": "Sends a message to the selected Azure Storage Queue send queue.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Queue configuration",
+          "description": "The Azure Storage Queue configuration whose send queue will receive the message."
+        },
+        "message": {
+          "name": "Message",
+          "description": "The text to send to the queue. Use a Jinja template that renders to a dict or list to send structured JSON instead of plain text."
+        }
+      }
+    }
+  },
+  "device_automation": {
+    "trigger_type": {
+      "azure_storage_queue.message_received": "Message received"
+    }
+  },
+  "exceptions": {
+    "device_not_valid": {
+      "message": "Device with ID {device_id} is invalid or not found."
+    },
+    "device_config_entry_not_loaded": {
+      "message": "The configuration for device ID {device_id} is not loaded."
+    },
+    "unhandled_trigger_type": {
+      "message": "Unhandled trigger type {trigger_type}."
+    }
+  }
+}
