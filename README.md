@@ -1,5 +1,7 @@
 # Azure Storage Queue Custom Integration
 
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=standsi&repository=AzureStorageQueue)
+
 This custom integration supports:
 
 - Receiving JSON messages from an Azure Storage Queue and firing the `azure_storage_queue_message` event.
@@ -7,6 +9,8 @@ This custom integration supports:
 - Multiple config entries, each with one or both of:
   - `queuename` (receive queue)
   - `send_queuename` (send queue)
+
+[![Open your Home Assistant instance and start setting up a new integration.](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=azure_storage_queue)
 
 ## Important Configuration Rules
 
