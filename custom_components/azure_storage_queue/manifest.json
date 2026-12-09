@@ -9,5 +9,5 @@
   "issue_tracker": "https://github.com/standsi/AzureStorageQueue/issues",
   "quality_scale": "bronze",
   "requirements": ["azure-storage-queue==12.17.0"],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
