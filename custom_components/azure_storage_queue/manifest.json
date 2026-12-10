@@ -1,13 +1,15 @@
 {
   "domain": "azure_storage_queue",
   "name": "Azure Storage Queue",
+  "categories": ["computers_network.cloud_developer_tools"],
   "codeowners": ["@standsi"],
   "config_flow": true,
+  "connectivity": ["cloud"],
   "documentation": "https://github.com/standsi/AzureStorageQueue",
   "integration_type": "service",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/standsi/AzureStorageQueue/issues",
   "quality_scale": "bronze",
   "requirements": ["azure-storage-queue==12.17.0"],
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
